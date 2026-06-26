@@ -1,0 +1,4 @@
+interface:
+  display_name: "Figma Editable Dashboard"
+  short_description: "Build editable dashboard scenes in Figma"
+  default_prompt: "Use $figma-editable-dashboard to convert this dashboard brief into editable Figma scenes and document the workflow."

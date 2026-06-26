@@ -1,0 +1,14 @@
+{
+  "name": "figma-editable-dashboard-skill",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Agent skill for creating editable Figma dashboard scenes from briefs, screenshots, and client comments.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "render:sample": "node figma-editable-dashboard/scripts/render_svg_png.mjs figma-editable-dashboard/assets/sample-dashboard-editable.svg figma-editable-dashboard/assets/sample-dashboard-preview.png"
+  },
+  "dependencies": {
+    "sharp": "^0.33.5"
+  }
+}
